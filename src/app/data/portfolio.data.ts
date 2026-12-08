@@ -14,7 +14,7 @@ export const PROFILE = {
     linkedin: 'https://www.linkedin.com/in/vladmir-gnouyaro-98894b260',
     whatsapp: 'https://wa.me/22893547586',
     /** Laisser vide pour masquer le lien. */
-    github: '',
+    github: 'https://github.com/vladkernel',
   },
 };
 
