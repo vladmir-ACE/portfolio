@@ -1,1 +1,103 @@
-{}
+{
+  "header": {
+    "role": "Software Engineer",
+    "cv": "Resume",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "nav": {
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "status": "Available for new projects",
+    "location": "Togo",
+    "lead1": "I design and build web and mobile products end to end — from the API to the interface. Currently at",
+    "lead2": ", working on an HR platform used by several companies.",
+    "ctaProjects": "See my work",
+    "ctaContact": "Get in touch",
+    "photoAlt": "Portrait of Lanwi Vladmir"
+  },
+  "xp": {
+    "title": "Experience",
+    "role": {
+      "engineer": "Software Engineer",
+      "webdev": "Web Developer"
+    },
+    "kernel": {
+      "period": "2025 — Now",
+      "b1": "Building an HR platform (COR / EOR) in an Nx monorepo, across front-end and back-end.",
+      "b2": "Pixel-perfect Angular implementation of Figma designs, with strong attention to UX and accessibility.",
+      "b3": "REST APIs with NestJS and GraphQL services exposed through Hasura.",
+      "b4": "Firebase, Evoliz, HubSpot and Slack integrations: authentication, payroll, billing, CRM, automation."
+    },
+    "dreammore": {
+      "b1": "Front-end of a multi-category e-commerce platform, responsive on desktop and mobile.",
+      "b2": "API integration: product catalogue, cart, checkout flow.",
+      "b3": "Close collaboration with designers and the back-end team."
+    },
+    "freelance": {
+      "b1": "Website for the ASN non-profit, with online donations.",
+      "b2": "Website for Agrovision BE, an agricultural consulting firm."
+    }
+  },
+  "projects": {
+    "title": "Selected work",
+    "intro": "A selection of projects that are live and used every day, with context, my role and the stack.",
+    "shotAlt": "Project screenshot",
+    "kernel": {
+      "title": "Kernel — HR Platform (EOR)",
+      "desc": "A platform used by several companies to hire and employ talent in Africa: sourcing, compliant local contracts, payroll and billing. Angular front-end, NestJS API and GraphQL."
+    },
+    "asn": {
+      "title": "ASN — Smile with NF",
+      "desc": "Awareness website about neurofibromatosis, with a donation module for the non-profit."
+    },
+    "agrovision": {
+      "title": "Agrovision BE",
+      "desc": "Website for an agricultural consulting firm in Togo: services, training, shop and resources."
+    },
+    "tag": {
+      "donations": "Online donations",
+      "showcase": "Showcase"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "intro": "The technologies and tools I use every day on my projects.",
+    "front": "Front-end",
+    "mobile": "Mobile",
+    "back": "Back-end",
+    "tools": "Tools",
+    "level": "Level {{level}} of 3"
+  },
+  "about": {
+    "title": "About",
+    "big": "I enjoy turning complex problems into simple solutions — and building products that last.",
+    "p1": "Angular for modern, maintainable web apps, Flutter for cross-platform mobile, NestJS and Django for robust APIs. I work closely with product managers and designers.",
+    "p2": "Outside of code: football, basketball, tennis, cinema and music.",
+    "facts": {
+      "based": "Based in",
+      "basedValue": "Togo",
+      "experience": "Experience",
+      "experienceValue": "2+ years",
+      "languages": "Languages",
+      "remote": "Remote",
+      "remoteValue": "Yes"
+    }
+  },
+  "contact": {
+    "kicker": "05 — Contact",
+    "title1": "A project, a role,",
+    "title2": "an idea?",
+    "title3": "Let's talk.",
+    "copy": "Copy",
+    "copied": "Copied ✓",
+    "cv": "Resume (PDF)",
+    "rights": "© {{year}} Lanwi Vladmir",
+    "built": "Designed & built with Angular"
+  }
+}
